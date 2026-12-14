@@ -1,4 +1,4 @@
-# Pixel Vault — CodeAlpha Task 1
+# Pixel Vault — CodeAlpha internship Project
 
 A modern, responsive image gallery built for the **CodeAlpha Frontend Development Internship — Task 1: Image Gallery**.
 
